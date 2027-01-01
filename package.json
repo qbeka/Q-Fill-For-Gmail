@@ -24,10 +24,10 @@
     "screenshots": "node scripts/screenshots.mjs"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.5",
-    "eslint": "^9.39.5",
-    "geist": "^1.9.2",
-    "globals": "^17.14.0",
-    "playwright": "^1.65.0"
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "geist": "^1.10.0",
+    "globals": "^17.15.1",
+    "playwright": "^1.66.1"
   }
 }
